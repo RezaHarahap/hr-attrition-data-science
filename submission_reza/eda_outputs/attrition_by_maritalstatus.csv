@@ -1,0 +1,4 @@
+MaritalStatus,employee_count,attrition_count,attrition_rate_pct
+Single,352,94,26.7
+Married,464,62,13.36
+Divorced,242,23,9.5

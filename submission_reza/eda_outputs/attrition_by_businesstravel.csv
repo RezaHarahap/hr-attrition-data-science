@@ -1,0 +1,4 @@
+BusinessTravel,employee_count,attrition_count,attrition_rate_pct
+Travel_Frequently,205,51,24.88
+Travel_Rarely,746,117,15.68
+Non-Travel,107,11,10.28

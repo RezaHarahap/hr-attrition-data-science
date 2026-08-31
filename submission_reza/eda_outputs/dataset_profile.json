@@ -1,0 +1,14 @@
+{
+  "total_rows": 1470,
+  "total_columns": 35,
+  "unique_employee_ids": 1470,
+  "duplicate_rows": 0,
+  "labeled_rows": 1058,
+  "unlabeled_rows": 412,
+  "attrition_count": 179,
+  "retained_count": 879,
+  "attrition_rate_pct": 16.92,
+  "missing_by_column": {
+    "Attrition": 412
+  }
+}

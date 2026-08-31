@@ -1,0 +1,5 @@
+IncomeQuartile,employee_count,attrition_count,attrition_rate_pct
+Q1 (terendah),265,77,29.06
+Q2,264,44,16.67
+Q3,264,32,12.12
+Q4 (tertinggi),265,26,9.81

@@ -1,0 +1,68 @@
+{
+  "selected_model": "Calibrated Logistic Regression",
+  "selection_metric": "mean 5-fold cross-validation PR-AUC on training data",
+  "threshold_strategy": "maximize out-of-fold F2 with precision >= 0.40",
+  "selected_threshold": 0.21941952223100528,
+  "train_rows": 846,
+  "test_rows": 212,
+  "train_attrition_rate": 0.1690307328605201,
+  "test_attrition_rate": 0.16981132075471697,
+  "default_threshold_metrics": {
+    "precision": 0.625,
+    "recall": 0.2777777777777778,
+    "f1_score": 0.38461538461538464,
+    "f2_score": 0.3125,
+    "roc_auc": 0.8093434343434343,
+    "pr_auc": 0.5312943054341915,
+    "brier_score": 0.10998345230013447
+  },
+  "adjusted_threshold_metrics": {
+    "precision": 0.34328358208955223,
+    "recall": 0.6388888888888888,
+    "f1_score": 0.44660194174757284,
+    "f2_score": 0.5450236966824644,
+    "roc_auc": 0.8093434343434343,
+    "pr_auc": 0.5312943054341915,
+    "brier_score": 0.10998345230013447
+  },
+  "excluded_features": [
+    "EmployeeId",
+    "EmployeeCount",
+    "Over18",
+    "StandardHours",
+    "Gender",
+    "MaritalStatus"
+  ],
+  "numeric_features": [
+    "Age",
+    "DailyRate",
+    "DistanceFromHome",
+    "Education",
+    "EnvironmentSatisfaction",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobSatisfaction",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "categorical_features": [
+    "BusinessTravel",
+    "Department",
+    "EducationField",
+    "JobRole",
+    "OverTime"
+  ]
+}
